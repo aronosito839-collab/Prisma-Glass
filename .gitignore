@@ -1,0 +1,16 @@
+# Build output
+build/
+*.apk
+*.aab
+
+# Signing keys — never commit
+signing/
+*.keystore
+*.jks
+
+# Local tooling / OS
+.android-toolchain/
+.DS_Store
+.idea/
+*.iml
+local.properties
