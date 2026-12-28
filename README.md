@@ -5,13 +5,7 @@ that recolor the whole app, and a clean home screen — in Spanish and English.
 
 **⬇️ Download:** https://prisma-glass.alehost.xyz/
 
-<p align="center">
-  <img src="docs/screenshots/theme-rosa.jpg" width="18%" alt="Rosa theme">
-  <img src="docs/screenshots/theme-azul.jpg" width="18%" alt="Azul theme">
-  <img src="docs/screenshots/theme-verde.jpg" width="18%" alt="Verde theme">
-  <img src="docs/screenshots/theme-plata.jpg" width="18%" alt="Plata theme">
-  <img src="docs/screenshots/theme-grafito.jpg" width="18%" alt="Grafito theme">
-</p>
+📸 **See the themes in motion:** https://prisma-glass.alehost.xyz/
 
 ## Features
 
@@ -58,7 +52,6 @@ src/                  Java sources (com.prismaglass.browser)
 res/                  Android resources, theme wallpapers, launcher icons
 libs/liquidglass/     QWEA0 Liquid-Glass-Android (MIT), see its LICENSE
 libs/kotlin-stdlib.jar
-docs/screenshots/     Theme screenshots
 build.sh              Build script (no Gradle)
 ```
 
